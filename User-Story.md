@@ -7,3 +7,6 @@ SO I CAN get deeper information about that movie
 	- soundtrack info => spotify playlist
 
 	- get movie trivia
+
+	- find wear I can stream said movie
+
