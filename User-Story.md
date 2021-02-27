@@ -8,5 +8,5 @@ SO I CAN get deeper information about that movie
 
 	- get movie trivia
 
-	- find wear I can stream said movie
+	- find where I can stream said movie
 
